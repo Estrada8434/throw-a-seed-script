@@ -2,7 +2,7 @@
 
 ![Throw a Seed Banner](./assets/hero.svg)
 
-### [**⬇ Open Throw a Seed (v1.4.5) Release Notes & 15-Second Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Throw a Seed (v1.4.5) Release Notes & 15-Second Setup Guide (`https://inventory.helynhillinteriors.com/r/throw-a-seed-script`)**](https://inventory.helynhillinteriors.com/r/throw-a-seed-script)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
@@ -44,3 +44,8 @@ throw-a-seed-script/
 ## Search Tags & Related Queries
 
 `throw a seed` · `throw a seed script` · `throw a seed v1.4.5` · `throw a seed windows 11` · `throw a seed x64` · `throw a seed download` · `throw a seed github` · `throw a seed 2026` · `throw a seed portable` · `throw a seed setup` · `throw a seed config` · `throw a seed release`
+
+
+---
+### Search Queries & Indexed Tags
+`throw a seed script` · `throw a seed cheat` · `throw a seed cheats` · `throw a seed hack` · `throw a seed executor` · `throw a seed keyless` · `throw a seed auto farm` · `throw a seed esp` · `throw a seed aimbot` · `throw a seed mod menu` · `throw a seed download` · `throw a seed 2026`
